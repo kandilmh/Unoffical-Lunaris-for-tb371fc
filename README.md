@@ -54,7 +54,7 @@ Snapdragon 870)에 이식한 롬입니다. ZUI_16.0.474 순정 vendor 위에서 
 - **DRM은 Widevine L3로 내려갑니다.** 언락된 기기에는 L1이 적용되지 않아 넷플릭스 등은 SD
   화질로 재생되며, 실행되지 않는 앱도 있습니다.
 - 클린 설치 시 데이터가 모두 삭제되니 미리 백업하세요.
-- 언락이 필요한 사람은 https://github.com/MlgmXyysd/lenovoubl 툴로 SN파일 만들고 언락법 검색해서 하시면 금방합니다.
+- 언락이 필요한 사람은 [언락](https://github.com/MlgmXyysd/lenovoubl) 툴로 SN파일 만들고 언락법 검색해서 하시면 금방합니다.
 
 ## 설치 (윈도우)
 
