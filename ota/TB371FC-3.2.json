@@ -1,1 +1,40 @@
-{"response": []}
+{
+ "response": [
+  {
+   "filename": "lunaris-tb371fc-3.2-to-3.3.zip",
+   "download": "https://github.com/kandilmh/Unoffical-Lunaris-for-tb371fc/releases/download/v3.3/lunaris-tb371fc-3.2-to-3.3.zip",
+   "timestamp": 1795238607,
+   "sha256": "2d5a94d7632e5e17e1d102adef36bd500c0c5fec6ed50a51c7a15335f28c401a",
+   "size": 155577205,
+   "version": "3.3",
+   "os_sdk_level": 36,
+   "os_patch_level": "2026-11-01",
+   "buildtype": "UNOFFICIAL",
+   "maintainer": "kandilmh",
+   "oem": "Lenovo",
+   "device": "TB371FC",
+   "changelog": {
+    "en": [
+     "Touch: a new midpoint rule detects the frozen-contact state automatically, and short taps (under 200 ms) no longer count as a freeze, so typing no longer causes false touch firmware reloads.",
+     "Touch: the reload after the AOD ends now has a single owner and no longer races with the other reload paths.",
+     "Touch: the charger state is read again after boot, so the touch IC starts with the right charger mode.",
+     "AOD: CPU/GPU caps are applied only after the AOD is confirmed for 3 s and are restored exactly when it ends; the profile helper no longer overlaps at boot or on AOD exit.",
+     "AOD: Extra dim fades in at the lowest ambient brightness. At exactly 0 lux it keeps getting darker over one minute, down to the darkest level.",
+     "Charging: the thermal level setter follows the stock kernel (no limit with the screen off, a higher current table for PPS), and the JEITA temperature handling is aligned with the stock code.",
+     "Charging: the battery current sign matches the stock kernel (positive while charging), so the lock screen shows the real charging speed.",
+     "System: the /data/tb371fc folder of the performance helper has its own SELinux type."
+    ],
+    "ko": [
+     "\ud130\uce58: \uc911\uac04\uc810 \uaddc\uce59\uc774 \ud130\uce58 \uace0\ucc29 \uc0c1\ud0dc\ub97c \uc790\ub3d9\uc73c\ub85c \uac10\uc9c0\ud569\ub2c8\ub2e4. 200 ms\ubcf4\ub2e4 \uc9e7\uc740 \ud0ed\uc740 \uace0\ucc29\uc73c\ub85c \uc138\uc9c0 \uc54a\uc73c\ubbc0\ub85c, \uae00\uc790\ub97c \uc785\ub825\ud560 \ub54c \ud130\uce58 \ud38c\uc6e8\uc5b4\uac00 \uc798\ubabb \ub2e4\uc2dc \uae30\ub85d\ub418\ub294 \uc77c\uc774 \uc5c6\uc5b4\uc9d1\ub2c8\ub2e4.",
+     "\ud130\uce58: AOD\uac00 \ub05d\ub0a0 \ub54c\uc758 \ud130\uce58 \uc7ac\uae30\ub85d\uc744 \ud55c \uacf3\uc5d0\uc11c\ub9cc \ub9e1\ub3c4\ub85d \ubc14\uafe8\uc2b5\ub2c8\ub2e4. \ub2e4\ub978 \uc7ac\uae30\ub85d \uacbd\ub85c\uc640 \uacb9\uce58\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
+     "\ud130\uce58: \ubd80\ud305 \ub4a4 \ucda9\uc804\uae30 \uc0c1\ud0dc\ub97c \ub2e4\uc2dc \uc77d\uc5b4 \ud130\uce58 IC\uac00 \uc62c\ubc14\ub978 \ucda9\uc804 \ubaa8\ub4dc\ub85c \uc2dc\uc791\ud569\ub2c8\ub2e4.",
+     "AOD: CPU/GPU \uc81c\ud55c\uc740 AOD\ub97c 3\ucd08 \ub3d9\uc548 \ud655\uc778\ud55c \ub4a4\uc5d0\ub9cc \uc801\uc6a9\ud558\uace0, \ub05d\ub0a0 \ub54c \uc6d0\ub798\ub300\ub85c \ub418\ub3cc\ub9bd\ub2c8\ub2e4. \ubd80\ud305\uacfc AOD \uc885\ub8cc \ub54c \uc131\ub2a5 \ub3c4\uc6b0\ubbf8\uac00 \uacb9\uccd0 \uc2e4\ud589\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
+     "AOD: \uac00\uc7a5 \uc5b4\ub450\uc6b4 \uc8fc\ubcc0 \ubc1d\uae30\uc5d0\uc11c \ub354 \uc5b4\ub461\uac8c(Extra dim)\uac00 \uc11c\uc11c\ud788 \ucf1c\uc9d1\ub2c8\ub2e4. \uc8fc\ubcc0 \uc870\ub3c4\uac00 \uc815\ud655\ud788 0 lux\uc774\uba74 1\ubd84\uc5d0 \uac78\uccd0 \uac00\uc7a5 \uc5b4\ub450\uc6b4 \ub2e8\uacc4\uae4c\uc9c0 \uacc4\uc18d \ub0b4\ub824\uac11\ub2c8\ub2e4.",
+     "\ucda9\uc804: \uc628\ub3c4 \ub2e8\uacc4 \uc124\uc815\uc774 \uc21c\uc815 \ucee4\ub110 \ubc29\uc2dd\uc785\ub2c8\ub2e4. \ud654\uba74\uc774 \uaebc\uc9c0\uba74 \uc81c\ud55c\ud558\uc9c0 \uc54a\uace0 PPS\uc5d0\ub294 \ub354 \ub192\uc740 \uc804\ub958 \ud45c\ub97c \uc501\ub2c8\ub2e4. JEITA \uc628\ub3c4 \ucc98\ub9ac\ub3c4 \uc21c\uc815 \ucf54\ub4dc\uc640 \ub9de\ucdc4\uc2b5\ub2c8\ub2e4.",
+     "\ucda9\uc804: \ubc30\ud130\ub9ac \uc804\ub958 \ubd80\ud638\ub97c \uc21c\uc815 \ucee4\ub110\uacfc \uac19\uac8c \ud588\uc2b5\ub2c8\ub2e4(\ucda9\uc804 \uc911 \uc591\uc218). \uc7a0\uae08\ud654\uba74\uc5d0 \uc2e4\uc81c \ucda9\uc804 \uc18d\ub3c4\uac00 \ud45c\uc2dc\ub429\ub2c8\ub2e4.",
+     "\uc2dc\uc2a4\ud15c: \uc131\ub2a5 \ub3c4\uc6b0\ubbf8\uc758 /data/tb371fc \ud3f4\ub354\uc5d0 \ubcc4\ub3c4 SELinux \ud0c0\uc785\uc744 \uc9c0\uc815\ud588\uc2b5\ub2c8\ub2e4."
+    ]
+   }
+  }
+ ]
+}
