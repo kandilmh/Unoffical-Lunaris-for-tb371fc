@@ -1,6 +1,6 @@
 # Lunaris for the Lenovo TB371FC (unofficial)
 
-- **최신 버전은 3.2입니다.** 3.2부터 부트로더 잠금 상태를 기준으로 빌드하며, LTbox EDL 패키지로만 설치합니다. 설치 방법은 [v3.2 릴리스 노트](https://github.com/kandilmh/Unoffical-Lunaris-for-tb371fc/releases/tag/v3.2)를 따릅니다. 아래 fastboot 설치 안내는 3.1.3 이전 버전 기준입니다.
+- **최신 버전은 3.4입니다.** 3.2부터 부트로더 잠금 상태를 기준으로 빌드하며, LTbox EDL 패키지로만 설치합니다. 설치 방법은 [v3.2 릴리스 노트](https://github.com/kandilmh/Unoffical-Lunaris-for-tb371fc/releases/tag/v3.2)를 따릅니다. 아래 fastboot 설치 안내는 3.1.3 이전 버전 기준입니다.
 - 3.x(Lunaris 3.13 기반)는 아직 가져오지 못한 기능과 동작하지 않는 기능이 있습니다. 설치 여부는 본인 선택입니다.
 - 잠금은 [리락](https://github.com/kandilmh/TB371fc-relock)을 참조합니다. 넷플릭스는 기기 내장 pixel 속성에서 pixel tablet을 설정하고, 넷플릭스 데이터를 지운 뒤 다시 로그인하면 L1로 복구됩니다.
 
