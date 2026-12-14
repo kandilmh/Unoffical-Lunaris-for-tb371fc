@@ -1,0 +1,32 @@
+{
+ "response": [
+  {
+   "filename": "lunaris-tb371fc-3.4-to-3.5.zip",
+   "download": "https://github.com/kandilmh/Unoffical-Lunaris-for-tb371fc/releases/download/v3.5/lunaris-tb371fc-3.4-to-3.5.zip",
+   "timestamp": 1796531269,
+   "sha256": "1edf61ad0225ba654ca705b396e71ee3c3074b1f558cc1a2a66fcf7d3a80fffb",
+   "size": 65926828,
+   "version": "3.5",
+   "os_sdk_level": 36,
+   "os_patch_level": "2026-11-01",
+   "buildtype": "UNOFFICIAL",
+   "maintainer": "kandilmh",
+   "oem": "Lenovo",
+   "device": "TB371FC",
+   "changelog": {
+    "en": [
+     "Touch: a new rule catches the coordinate freeze in which a moving finger reports only where it touched down and one far point. Three such contacts within 60 s reload the touch firmware. Contacts with a second finger or the pen nearby are not counted.",
+     "Touch: one contact that stays still for 150 ms or more and then jumps 2000 raw units or more through an exact midpoint now reloads the touch firmware at once, without waiting for three contacts. The three-contact midpoint rule stays as before.",
+     "Touch: after the always-on display or wake firmware reload, the midpoint and two-point rules wait 20 s instead of 60 s, so a freeze that starts right after unlocking is fixed sooner.",
+     "Lock screen and AOD: the charging line shows the battery net charge (A, W and V from one reading), refreshed every 5 s while it is visible on a wired charger. A failed reading hides the numbers instead of showing the charger limit, and a net discharge shows 0.0 W."
+    ],
+    "ko": [
+     "\ud130\uce58: \uc190\uac00\ub77d\uc744 \uc6c0\uc9c1\uc5ec\ub3c4 \ucc98\uc74c \ub2ff\uc740 \uacf3\uacfc \uba3c \ud55c \uc810\ub9cc \ubcf4\uace0\ub418\ub294 \uc88c\ud45c \uace0\ucc29\uc744 \uc0c8 \uaddc\uce59\uc73c\ub85c \uc7a1\uc2b5\ub2c8\ub2e4. \uc774\ub7f0 \uc811\ucd09\uc774 60\ucd08 \uc548\uc5d0 3\ubc88 \ub098\uc624\uba74 \ud130\uce58 \ud38c\uc6e8\uc5b4\ub97c \ub2e4\uc2dc \uae30\ub85d\ud569\ub2c8\ub2e4. \ub450 \ubc88\uc9f8 \uc190\uac00\ub77d\uc774\ub098 \ud39c\uc774 \uac00\uae4c\uc774 \uc788\ub358 \uc811\ucd09\uc740 \uc138\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
+     "\ud130\uce58: 150ms \uc774\uc0c1 \uba48\ucdb0 \uc788\ub2e4\uac00 \uc815\ud655\ud55c \uc911\uac04\uc810\uc744 \uac70\uccd0 2000 raw \uc774\uc0c1 \uac74\ub108\ub6f4 \uc811\ucd09\uc740 3\ubc88\uc744 \uae30\ub2e4\ub9ac\uc9c0 \uc54a\uace0 \ud55c \ubc88\uc5d0 \ud130\uce58 \ud38c\uc6e8\uc5b4\ub97c \ub2e4\uc2dc \uae30\ub85d\ud569\ub2c8\ub2e4. \uae30\uc874 \uc911\uac04\uc810 3\ud68c \uaddc\uce59\uc740 \uadf8\ub300\ub85c\uc785\ub2c8\ub2e4.",
+     "\ud130\uce58: AOD\ub098 \ud654\uba74 \ucf1c\uc9d0 \ub54c \ud38c\uc6e8\uc5b4\ub97c \ub2e4\uc2dc \uae30\ub85d\ud55c \ub4a4 \uc911\uac04\uc810\u00b72\uc88c\ud45c \uaddc\uce59\uc774 60\ucd08 \ub300\uc2e0 20\ucd08\ub9cc \uae30\ub2e4\ub9bd\ub2c8\ub2e4. \uc7a0\uae08\uc744 \ud480\uc790\ub9c8\uc790 \uc0dd\uae34 \uace0\ucc29\uc774 \ub354 \ube68\ub9ac \ud480\ub9bd\ub2c8\ub2e4.",
+     "\uc7a0\uae08\ud654\uba74\u00b7AOD: \ucda9\uc804 \uc904\uc5d0 \ubc30\ud130\ub9ac \uc21c\ucda9\uc804(\ud55c \ubc88 \uc77d\uc740 A\u00b7W\u00b7V)\uc744 \ud45c\uc2dc\ud558\uace0, \uc720\uc120 \ucda9\uc804 \uc911 \ud654\uba74\uc5d0 \ubcf4\uc774\ub294 \ub3d9\uc548 5\ucd08\ub9c8\ub2e4 \uac31\uc2e0\ud569\ub2c8\ub2e4. \uc77d\uae30\uc5d0 \uc2e4\ud328\ud558\uba74 \ucda9\uc804\uae30 \uc0c1\ud55c\uac12 \ub300\uc2e0 \uc22b\uc790\ub97c \uc228\uae30\uace0, \uc21c\ubc29\uc804\uc774\uba74 0.0W\ub85c \ud45c\uc2dc\ud569\ub2c8\ub2e4."
+    ]
+   }
+  }
+ ]
+}
