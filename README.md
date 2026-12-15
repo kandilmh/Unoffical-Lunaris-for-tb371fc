@@ -1,7 +1,7 @@
 # Lunaris for the Lenovo TB371FC (unofficial)
 
-- **최신 버전은 3.4입니다.** 3.2부터 부트로더 잠금 상태를 기준으로 빌드하며, LTbox EDL 패키지로만 설치합니다. 설치 방법은 [v3.2 릴리스 노트](https://github.com/kandilmh/Unoffical-Lunaris-for-tb371fc/releases/tag/v3.2)를 따릅니다. 아래 fastboot 설치 안내는 3.1.3 이전 버전 기준입니다.
-- 3.x(Lunaris 3.13 기반)는 아직 가져오지 못한 기능과 동작하지 않는 기능이 있습니다. 설치 여부는 본인 선택입니다.
+- **최신 버전은 3.6입니다.** 3.2부터 부트로더 잠금 상태를 기준으로 빌드하며, LTbox EDL 패키지로만 설치합니다. 설치 방법은 [v3.2 릴리스 노트](https://github.com/kandilmh/Unoffical-Lunaris-for-tb371fc/releases/tag/v3.2)를 따릅니다. 아래 fastboot 설치 안내는 3.1.3 이전 버전 기준입니다.
+- 3.x(3.5까지 Lunaris 3.13, 3.6부터 Lunaris 3.14 기반)는 아직 가져오지 못한 기능과 동작하지 않는 기능이 있습니다. 설치 여부는 본인 선택입니다.
 - 잠금은 [리락](https://github.com/kandilmh/TB371fc-relock)을 참조합니다. 넷플릭스는 기기 내장 pixel 속성에서 pixel tablet을 설정하고, 넷플릭스 데이터를 지운 뒤 다시 로그인하면 L1로 복구됩니다.
 
 
@@ -11,7 +11,7 @@ TB371fc용 롬이며 대부분의 기능들은 정상작동 합니다. 혹시 �
 - 펜기능을 구현해뒀습니다 btb131말고 ap501 / 501u도 네이티브로 사용 가능하며 화면이 꺼지고 1분뒤 펜이 자동으로 절전모드로 진입하도록 해서 대기상태에서 배터리가 빨리 닳는것을 줄였습니다.
 - 펜 호버, 팜리젝션, 실수로인한 터치방지 옵션 전부다 정상작동 합니다.
 
-Lunaris AOSP 3.13(Android 16, 구글 앱 포함)을 Lenovo Xiaoxin Pad Pro 12.7(TB371FC,
+Lunaris AOSP 3.14(Android 16, 구글 앱 포함)를 Lenovo Xiaoxin Pad Pro 12.7(TB371FC,
 Snapdragon 870)에 이식한 롬입니다. ZUI_16.0.474 순정 vendor 위에서 동작합니다.
 
 개인 빌드이며 Lenovo, Lunaris 팀과는 무관합니다.
