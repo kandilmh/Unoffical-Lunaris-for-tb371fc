@@ -1,1 +1,28 @@
-{"response": []}
+{
+ "response": [
+  {
+   "filename": "lunaris-tb371fc-3.9-to-3.10.zip",
+   "download": "https://github.com/kandilmh/Unoffical-Lunaris-for-tb371fc/releases/download/v3.10/lunaris-tb371fc-3.9-to-3.10.zip",
+   "timestamp": 1797678143,
+   "sha256": "4012ee7a34b49e3d603bc05d23af0fc7d863d6c0b429a4158eca33418e4d5e4c",
+   "size": 19228329,
+   "version": "3.10",
+   "os_sdk_level": 36,
+   "os_patch_level": "2026-12-01",
+   "buildtype": "UNOFFICIAL",
+   "maintainer": "kandilmh",
+   "oem": "Lenovo",
+   "device": "TB371FC",
+   "changelog": {
+    "ko": [
+     "\uc790\ub3d9 \uc5c5\ub370\uc774\ud2b8\ub97c \ub044\uba74 \uc544\uc9c1 \uc2dc\uc791\ud558\uc9c0 \uc54a\uc740 \uc790\ub3d9 \ub2e4\uc6b4\ub85c\ub4dc\uc640 \uc124\uce58 \uc608\uc57d\uc744 \ud574\uc81c\ud569\ub2c8\ub2e4. \uc9c1\uc811 \uc694\uccad\ud55c \uc124\uce58\ub294 \uc720\uc9c0\ud569\ub2c8\ub2e4.",
+     "\ub2e4\uc6b4\ub85c\ub4dc \uc7ac\uac1c \uc2dc \ud574\ub2f9 \uc5c5\ub370\uc774\ud2b8\uc758 \uc124\uce58 \uc608\uc57d\ub9cc \ud655\uc778\ud558\uace0, \uc790\ub3d9 \ub2e4\uc6b4\ub85c\ub4dc \uc9c1\uc804\uc5d0 \ub370\uc774\ud130 \uc694\uae08\uc774 \ubd80\uacfc\ub418\ub294 \uc5f0\uacb0\uc778\uc9c0 \ub2e4\uc2dc \ud655\uc778\ud569\ub2c8\ub2e4."
+    ],
+    "en": [
+     "Turning off automatic updates clears pending background downloads and installs. Explicit install requests are preserved.",
+     "Resuming a download now checks the install request for that update only. Automatic downloads recheck the network before starting."
+    ]
+   }
+  }
+ ]
+}
