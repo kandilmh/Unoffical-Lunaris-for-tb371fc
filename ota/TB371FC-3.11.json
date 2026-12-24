@@ -1,1 +1,30 @@
-{"response": []}
+{
+ "response": [
+  {
+   "filename": "lunaris-tb371fc-3.11-to-3.12.zip",
+   "download": "https://github.com/kandilmh/Unoffical-Lunaris-for-tb371fc/releases/download/v3.12/lunaris-tb371fc-3.11-to-3.12.zip",
+   "timestamp": 1798144377,
+   "sha256": "515c19a93aba8ac1fb252ec82c2b851f83741e0b5cf901549b8194e1ac4c7dd1",
+   "size": 17165067,
+   "version": "3.12",
+   "os_sdk_level": 36,
+   "os_patch_level": "2026-12-01",
+   "buildtype": "UNOFFICIAL",
+   "maintainer": "kandilmh",
+   "oem": "Lenovo",
+   "device": "TB371FC",
+   "changelog": {
+    "ko": [
+     "\ucda9\uc804: PPS \ucda9\uc804\uae30\uc5d0\uc11c \ucda9\uc804\ud38c\ud504\uac00 \ucd5c\ub300\ub85c \ub3d9\uc791\ud558\uc9c0 \uc54a\ub358 \ubb38\uc81c\ub97c \uc21c\uc815 \ucee4\ub110\uacfc \uac19\uc740 \ubc29\uc2dd\uc73c\ub85c \uc218\uc815\ud588\uc2b5\ub2c8\ub2e4(\ucee4\ub110 #46). \ucda9\uc804 \uc18d\ub3c4\ub294 \uc544\uc9c1 \uc2e4\uae30\uae30\uc5d0\uc11c \uce21\uc815\ud558\uc9c0 \uc54a\uc558\uc2b5\ub2c8\ub2e4.",
+     "\ucda9\uc804: \ub370\ubaac\uc774 \uc77d\ub294 \ubc30\ud130\ub9ac \ubaa9\ud45c \uc804\uc555\uacfc \uc804\ub958 \uc0c1\ud55c\uc774 \uc624\ub958\uac12\uc73c\ub85c \ub098\uc624\ub358 \ubd80\ubd84\uc744 \ubc14\ub85c\uc7a1\uace0, PPS \uc694\uccad \uc804\ub958\ub97c \uc21c\uc815\uacfc \uac19\uc774 \ucd5c\ub300 2.8A\ub85c \uc81c\ud55c\ud588\uc2b5\ub2c8\ub2e4.",
+     "\ucda9\uc804: PD \ucda9\uc804 \uc911 \uc804\ub958\uac00 \ub0ae\uc544\uc9c0\uba74 \uc21c\uc815\uacfc \uac19\uc740 \uae30\uc900\uc73c\ub85c \ucda9\uc804\ud38c\ud504\ub97c \ub055\ub2c8\ub2e4. QC3\uc640 \uace0\uc815 \uc804\uc555 PD \ucda9\uc804 \uc18d\ub3c4\ub294 \uadf8\ub300\ub85c\uc785\ub2c8\ub2e4."
+    ],
+    "en": [
+     "Charging: fixed the charge pump not running at full power with PPS chargers, in the same way as the stock kernel (kernel #46). Charging speed has not been measured on a device yet.",
+     "Charging: the battery voltage target and current limit read by the charging daemon no longer return an error value, and PPS requests are limited to 2.8 A as on stock.",
+     "Charging: on PD chargers the charge pump turns off at the same current level as on stock. QC3 and fixed-voltage PD charging speeds are unchanged."
+    ]
+   }
+  }
+ ]
+}
